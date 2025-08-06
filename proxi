@@ -1,0 +1,30 @@
+proxies:
+- name: joy888
+  server: id-awandata001.beritanect.click
+  port: 443
+  type: trojan
+  password: 123888
+  skip-cert-verify: true
+  sni: id-awandata001.beritanect.click
+  network: ws
+  ws-opts:
+    path: /trojan-go
+    headers:
+      Host: id-awandata001.beritanect.click
+  udp: true
+
+
+proxies:
+- name: 123888-id-awandata001.beritanect.click
+  server: id-awandata001.beritanect.click
+  port: 443
+  type: trojan
+  password: 123888
+  skip-cert-verify: true
+  sni: id-awandata001.beritanect.click
+  network: ws
+  ws-opts:
+    path: /trojan-go
+    headers:
+      Host: id-awandata001.beritanect.click
+  udp: true
